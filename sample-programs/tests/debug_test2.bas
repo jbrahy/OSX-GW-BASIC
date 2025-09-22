@@ -1,0 +1,7 @@
+10 FOR I = 1 TO 3
+20 PRINT "First I ="; I
+30 NEXT I
+40 FOR K = 1 TO 2
+50 PRINT "K ="; K
+60 NEXT K
+70 END

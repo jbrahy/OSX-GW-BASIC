@@ -1,0 +1,3 @@
+10 PRINT "Test"; 123
+20 PRINT "End"
+30 END

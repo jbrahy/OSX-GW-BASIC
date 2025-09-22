@@ -1,0 +1,26 @@
+10 REM Student grade calculator
+20 PRINT "Student Grade Calculator"
+30 PRINT
+40 STUDENT$ = "Alice Johnson"
+50 PRINT "Student: "; STUDENT$
+60 PRINT
+70 REM Test scores
+80 TEST1 = 85
+90 TEST2 = 92
+100 TEST3 = 78
+110 PRINT "Test 1: "; TEST1
+120 PRINT "Test 2: "; TEST2
+130 PRINT "Test 3: "; TEST3
+140 PRINT
+150 REM Calculate average
+160 TOTAL = TEST1 + TEST2 + TEST3
+170 AVERAGE = TOTAL / 3
+180 PRINT "Total points: "; TOTAL
+190 PRINT "Average: "; AVERAGE
+200 PRINT
+210 REM Determine letter grade
+220 IF AVERAGE >= 90 THEN PRINT "Grade: A"
+230 IF AVERAGE >= 80 THEN IF AVERAGE < 90 THEN PRINT "Grade: B"
+240 IF AVERAGE >= 70 THEN IF AVERAGE < 80 THEN PRINT "Grade: C"
+250 IF AVERAGE < 70 THEN PRINT "Grade: F"
+260 END
